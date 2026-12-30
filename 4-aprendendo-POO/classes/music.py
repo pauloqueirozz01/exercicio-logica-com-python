@@ -1,31 +1,28 @@
 class Music:
-  nome = ''
-  artista = ''
-  duracao = int
+  def __init__(self, title, artist, genre, onPlan):
+    self.title = title
+    self.artist = artist
+    self.genre = genre
+    self.onPlan = onPlan
 
+  def __str__(self):
+    status = (
+        "Somente no Plano Premium" 
+        if self.onPlan 
+        else "Disponível gratuitamente"
+      )
 
-Music1 = Music()
-Music1.nome = "Bohemian Rhapsody"
-Music1.artista = "Queen"
-Music1.duracao = 350
-print(Music1)
+    return f"""
+Música: {self.title},
+Artista: {self.artist},
+Gênero Musical: {self.genre}
+Disponibilidade: {status}
+      """
 
-Music2 = Music()
-Music2.nome = "Original"
-Music2.artista = "Malcom Todd"
-Music2.duracao = 160
-print(Music2)
+musica1 = Music(
+  title="Bohemian Rhapsody",
+  artist="Queen", 
+  genre="Rock", 
+  onPlan=False)
 
-Music3 = Music()
-Music3.nome = "The Feeling"
-Music3.artista = "Steve Lacy"
-Music3.duracao = 137
-
-
-## Acessando e impriminod as informações da instancia Music1
-print(f"""
-Acessando {Music1}, informações sobre a faixa {Music1.nome}
-Nome da Musica: {Music1.nome}
-Artista ou Banda: {Music1.artista}
-Duração: {Music1.duracao}
-""")
+print(musica1)
