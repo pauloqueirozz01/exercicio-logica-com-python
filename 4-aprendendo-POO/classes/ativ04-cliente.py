@@ -34,8 +34,24 @@ class Client:
 cliente1 = Client(
     name = "Paulo Queiroz",
     email = "pauloqueirozzdev@gmail.com",
-    phone = 85992831740,
+    phone = "85992831740",
+    created_at = datetime.now()
+  )
+
+cliente2 = Client(
+    name = "Maria Silva",
+    email = "maria.silva@gmail.com",
+    phone = "85999999999",
+    created_at = datetime.now()
+  )
+
+cliente3 = Client(
+    name = "João Souza",
+    email = "",
+    phone = "85988888888",
     created_at = datetime.now()
   )
 
 print(cliente1)
+print(cliente2)
+print(cliente3)
